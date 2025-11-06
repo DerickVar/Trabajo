@@ -1,0 +1,6 @@
+Ticket #5
+Estudiante: Pedro
+Estado final: COMPLETADO
+Urgente: Sí
+Notas:
+  Sin notas registradas.

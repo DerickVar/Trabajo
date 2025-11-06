@@ -1,0 +1,7 @@
+Ticket #3
+Estudiante: Andrés
+Estado final: COMPLETADO
+Urgente: Sí
+Notas:
+  1. hola1
+  2. hola2

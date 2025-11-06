@@ -1,0 +1,6 @@
+Ticket #6
+Estudiante: Pedrito
+Estado final: COMPLETADO
+Urgente: Sí
+Notas:
+  Sin notas registradas.

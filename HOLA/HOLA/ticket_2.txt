@@ -1,0 +1,6 @@
+Ticket #2
+Estudiante: Mathias
+Estado final: COMPLETADO
+Urgente: No
+Notas:
+  Sin notas registradas.
